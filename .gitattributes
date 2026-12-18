@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.gz binary
+*.jar binary
+*.zip binary
+resources/fabric.mod.json -text
